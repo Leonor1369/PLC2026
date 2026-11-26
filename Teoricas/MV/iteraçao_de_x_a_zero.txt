@@ -1,0 +1,27 @@
+pushi 0
+
+
+start
+pushs "input an integer"
+writes 
+read
+atoi 
+storeg 0
+
+beginwhile:
+pushg 0 // x
+pushi 0 // 0
+sup // x>0
+
+jz endwhile
+pushg 0
+writei 
+pushg 0
+pushi 1
+sub
+storeg 0 // x = x-1
+
+jump beginwhile
+
+endwhile:
+stop

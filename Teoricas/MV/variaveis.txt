@@ -1,0 +1,22 @@
+pushi 0 // var a
+pushi 0 // var b
+
+start 
+read 
+atoi
+storeg 0
+
+pushg 0
+pushi 2
+mul
+pushi 7
+add
+storeg 1
+
+pushg 0
+writei
+pushg 1 
+writei
+stop
+
+// b = a*2 +7

@@ -1,0 +1,24 @@
+pushi 0 // esta posiçao vai ser para o x 
+start 
+
+read
+atoi // all to int
+
+storeg 0 // x = int(input())
+
+pushg 0
+pushi 2
+mod 
+
+jz par
+pushs "x é ímpar"
+writes
+jump endif
+
+par:
+
+pushs "x é par"
+writes
+
+endif:
+stop
